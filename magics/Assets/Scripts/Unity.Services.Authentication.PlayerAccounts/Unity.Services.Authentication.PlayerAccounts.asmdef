@@ -1,0 +1,9 @@
+{
+  "name": "Unity.Services.Authentication.PlayerAccounts",
+  "references": [
+    "Unity.Services.Core",
+    "Unity.Services.Core.Internal",
+    "Newtonsoft.Json"
+  ],
+  "allowUnsafeCode": true
+}

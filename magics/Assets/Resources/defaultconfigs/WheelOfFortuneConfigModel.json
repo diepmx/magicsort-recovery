@@ -1,0 +1,134 @@
+{
+  "FirstLevelToShow": 130,
+  "MinBundleDownloadLevel" : 100,
+  "RewardProbabilities": {
+      "BlendedUserProbabilities": {
+        "WithCollection": [
+            {
+              "StageId": 1,
+              "Premium": 0.1,
+              "Basic": 0.4,
+              "Poor": 0.5
+            },
+            {
+              "StageId": 2,
+              "Premium": 0.1,
+              "Basic": 0.4,
+              "Poor": 0.5
+            },
+            {
+              "StageId": 3,
+              "Premium": 0.15,
+              "Basic": 0.15,
+              "Poor": 0.7
+            },
+            {
+              "StageId": 4,
+              "Premium": 0.2,
+              "Basic": 0.2,
+              "Poor": 0.6
+            },
+            {
+              "StageId": 5,
+              "Premium1": 0.3,
+              "Premium2": 0.7
+            }
+          ],
+        "WithoutCollection": [
+          {
+            "StageId": 1,
+            "Premium": 0.1,
+            "Basic": 0.4,
+            "Poor": 0.5
+          },
+          {
+            "StageId": 2,
+            "Premium": 0.1,
+            "Basic": 0.4,
+            "Poor": 0.5
+          },
+          {
+            "StageId": 3,
+            "Premium": 0.15,
+            "Basic": 0.15,
+            "Poor": 0.7
+          },
+          {
+            "StageId": 4,
+            "Premium": 0.2,
+            "Basic": 0.2,
+            "Poor": 0.6
+          },
+          {
+            "StageId": 5,
+            "Premium1": 0.3,
+            "Premium2": 0.7
+          }
+        ]
+      },
+      "IAPUserProbabilities": {
+        "WithCollection": [
+            {
+              "StageId": 1,
+              "Premium": 0.1,
+              "Basic": 0.4,
+              "Poor": 0.5
+            },
+            {
+              "StageId": 2,
+              "Premium": 0.1,
+              "Basic": 0.4,
+              "Poor": 0.5
+            },
+            {
+              "StageId": 3,
+              "Premium": 0.15,
+              "Basic": 0.1,
+              "Poor": 0.75
+            },
+            {
+              "StageId": 4,
+              "Premium": 0.15,
+              "Basic": 0.15,
+              "Poor": 0.7
+            },
+            {
+              "StageId": 5,
+              "Premium1": 0.1,
+              "Premium2": 0.9
+            }
+          ],
+        "WithoutCollection": [
+            {
+              "StageId": 1,
+              "Premium": 0.1,
+              "Basic": 0.4,
+              "Poor": 0.5
+            },
+            {
+              "StageId": 2,
+              "Premium": 0.1,
+              "Basic": 0.4,
+              "Poor": 0.5
+            },
+            {
+              "StageId": 3,
+              "Premium": 0.1,
+              "Basic": 0.1,
+              "Poor": 0.8
+            },
+            {
+              "StageId": 4,
+              "Premium": 0.15,
+              "Basic": 0.15,
+              "Poor": 0.7
+            },
+            {
+              "StageId": 5,
+              "Premium1": 0.1,
+              "Premium2": 0.9
+            }
+          ]
+      }
+    }
+}

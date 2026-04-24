@@ -1,0 +1,7 @@
+{
+  "name": "Unity.Notifications.Unified",
+  "references": [
+    "Unity.Notifications.Android"
+  ],
+  "allowUnsafeCode": true
+}

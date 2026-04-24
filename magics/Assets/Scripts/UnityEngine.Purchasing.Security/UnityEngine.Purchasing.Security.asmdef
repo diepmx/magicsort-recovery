@@ -1,0 +1,7 @@
+{
+  "name": "UnityEngine.Purchasing.Security",
+  "references": [
+    "UnityEngine.Purchasing.SecurityCore"
+  ],
+  "allowUnsafeCode": true
+}

@@ -1,0 +1,12 @@
+namespace Google.FlatBuffers
+{
+	public struct VectorOffset
+	{
+		public int Value;
+
+		public VectorOffset(int value)
+		{
+			Value = 0;
+		}
+	}
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Lofelt.NiceVibrations.Demo",
+  "references": [
+    "UnityEngine.UI",
+    "Lofelt.NiceVibrations"
+  ],
+  "allowUnsafeCode": true
+}

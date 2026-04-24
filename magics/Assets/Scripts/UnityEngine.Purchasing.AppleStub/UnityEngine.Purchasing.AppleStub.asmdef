@@ -1,0 +1,8 @@
+{
+  "name": "UnityEngine.Purchasing.AppleStub",
+  "references": [
+    "UnityEngine.Purchasing.AppleCore",
+    "Purchasing.Common"
+  ],
+  "allowUnsafeCode": true
+}

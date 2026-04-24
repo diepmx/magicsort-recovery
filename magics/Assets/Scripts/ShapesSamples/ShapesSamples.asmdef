@@ -1,0 +1,7 @@
+{
+  "name": "ShapesSamples",
+  "references": [
+    "ShapesRuntime"
+  ],
+  "allowUnsafeCode": true
+}

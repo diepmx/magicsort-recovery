@@ -1,0 +1,7 @@
+{
+  "name": "UnityEngine.Purchasing.AppleCore",
+  "references": [
+    "Purchasing.Common"
+  ],
+  "allowUnsafeCode": true
+}

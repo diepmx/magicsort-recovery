@@ -1,0 +1,7 @@
+{
+  "name": "SimpleFileBrowser.Runtime",
+  "references": [
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

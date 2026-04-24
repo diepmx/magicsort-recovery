@@ -1,0 +1,13 @@
+{
+  "name": "UnityEngine.Purchasing.Stores",
+  "references": [
+    "UnityEngine.Purchasing",
+    "Purchasing.Common",
+    "UnityEngine.Purchasing.WinRTCore",
+    "Unity.Services.Core.Internal",
+    "UnityEngine.Purchasing.Security",
+    "UnityEngine.Purchasing.SecurityCore",
+    "UnityEngine.Purchasing.AppleCore"
+  ],
+  "allowUnsafeCode": true
+}

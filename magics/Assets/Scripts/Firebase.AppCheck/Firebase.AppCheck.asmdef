@@ -1,0 +1,7 @@
+{
+  "name": "Firebase.AppCheck",
+  "references": [
+    "Firebase.App"
+  ],
+  "allowUnsafeCode": true
+}

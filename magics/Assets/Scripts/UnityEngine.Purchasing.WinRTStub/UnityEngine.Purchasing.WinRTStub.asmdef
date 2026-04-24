@@ -1,0 +1,7 @@
+{
+  "name": "UnityEngine.Purchasing.WinRTStub",
+  "references": [
+    "UnityEngine.Purchasing.WinRTCore"
+  ],
+  "allowUnsafeCode": true
+}
